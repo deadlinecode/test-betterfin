@@ -48,5 +48,17 @@
       "hasWebCss": false,
       "sha256": "9b4f2245cca912a3672e6128487f608aef6590dad38210bc610816f811320ab8"
     }
+  ],
+  "iconPacks": [
+    {
+      "id": "tabler-example",
+      "name": "Tabler (example copy)",
+      "version": "1.0.0",
+      "author": "Pawel Kuna",
+      "description": "A copy of the Tabler pack, to show the registry format",
+      "license": "MIT",
+      "url": "icons/tabler-example/betterfin-icons.json",
+      "sha256": "e75a8bbdcc89168764b646d5f40d55ef8d8368ba23ac19354dfc71688b8c2a31"
+    }
   ]
 }
