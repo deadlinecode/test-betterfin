@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "id": "sakura",
+  "name": "Sakura",
+  "version": "1.0.0",
+  "author": {
+    "name": "Example"
+  },
+  "description": "Blossom pink on white, or on dusk",
+  "license": "MIT",
+  "previews": [
+    "home.png"
+  ],
+  "tokens": {
+    "radius.md": 16,
+    "font.heading": "outfit",
+    "button.radius": "{radius.md}"
+  },
+  "schemes": {
+    "light": {
+      "tokens": {
+        "color.bg": "#FFF8F9",
+        "color.surface": "#FFFFFF",
+        "color.text": "#2B1A20",
+        "color.accent": "#B8325E"
+      }
+    },
+    "dark": {
+      "tokens": {
+        "color.bg": "#1A1216",
+        "color.surface": "#251A1F",
+        "color.text": "#FBEFF3",
+        "color.accent": "#F08FAE"
+      }
+    }
+  },
+  "layout": {
+    "schemeMode": "light"
+  }
+}

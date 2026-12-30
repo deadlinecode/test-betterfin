@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "name": "Example themes",
+  "description": "Two themes to try the store with",
+  "themes": [
+    {
+      "id": "harbour",
+      "name": "Harbour",
+      "version": "1.2.0",
+      "author": "Example",
+      "description": "Deep teal, round corners",
+      "schemes": [
+        "dark"
+      ],
+      "swatches": {
+        "bg": "#071316",
+        "surface": "#0E1F23",
+        "accent": "#0F7A84",
+        "text": "#EAF4F5"
+      },
+      "url": "themes/harbour/betterfin-theme.json",
+      "previews": [
+        "themes/harbour/home.png"
+      ],
+      "hasWebCss": false,
+      "sha256": "95f2a56f5f6e05fae956a6c2968dcbb858ced2c54fb330bdb86f1c779030a986"
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "version": "1.0.0",
+      "author": "Example",
+      "description": "Blossom pink on white, or on dusk",
+      "schemes": [
+        "light",
+        "dark"
+      ],
+      "swatches": {
+        "bg": "#FFF8F9",
+        "surface": "#FFFFFF",
+        "accent": "#B8325E",
+        "text": "#2B1A20"
+      },
+      "url": "themes/sakura/betterfin-theme.json",
+      "previews": [
+        "themes/sakura/home.png"
+      ],
+      "hasWebCss": false,
+      "sha256": "9b4f2245cca912a3672e6128487f608aef6590dad38210bc610816f811320ab8"
+    }
+  ]
+}

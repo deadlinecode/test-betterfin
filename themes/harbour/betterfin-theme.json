@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "id": "harbour",
+  "name": "Harbour",
+  "version": "1.2.0",
+  "author": {
+    "name": "Example"
+  },
+  "description": "Deep teal, round corners",
+  "license": "MIT",
+  "previews": [
+    "home.png"
+  ],
+  "tokens": {
+    "radius.md": 18,
+    "card.shadow": "4 16 #00000059",
+    "playerbar.bg": "mix({color.surface}, {color.accent}, 0.12)"
+  },
+  "schemes": {
+    "dark": {
+      "tokens": {
+        "color.bg": "#071316",
+        "color.surface": "#0E1F23",
+        "color.text": "#EAF4F5",
+        "color.accent": "#0F7A84"
+      }
+    }
+  },
+  "layout": {
+    "hero": "card",
+    "cardVariant": "framed"
+  }
+}
